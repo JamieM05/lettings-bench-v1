@@ -1,0 +1,5 @@
+node_modules/
+.bench/
+.env
+.env.*
+!.env.example
