@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this benchmark, please cite it, with the version you ran."
 title: "lettings-bench: a model running a lettings agency on its own"
 type: software
-version: 1.1.0
+version: 2.0.0
 date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/JamieM05/lettings-bench-v1"
