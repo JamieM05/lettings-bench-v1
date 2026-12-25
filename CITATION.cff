@@ -5,8 +5,8 @@ type: software
 version: 2.0.0
 date-released: "2026-12-23"
 license: MIT
-repository-code: "https://github.com/JamieM05/lettings-bench-v1"
-url: "https://jamiem05.github.io/lettings-bench-v1/results.html"
+repository-code: "https://github.com/JamieM05/lettings-bench"
+url: "https://jamiem05.github.io/lettings-bench/results.html"
 authors:
   - given-names: "Jamie"
     alias: "JamieM05"
